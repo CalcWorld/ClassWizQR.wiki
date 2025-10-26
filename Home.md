@@ -1,8 +1,6 @@
-# ClassWiz QR
-
 Standalone ClassWiz QR Code parser, no CASIO server needed.
 
-## Implemented Features
+# Implemented Features
 
 - Internationalization (i18n) implemented
 - Optimized adaptations for specific calculator models, such as JP models
