@@ -1,0 +1,15 @@
+# ClassWiz QR
+
+- [[Home]]
+- [[Calculate-Mode|Calculate Mode]]
+- [[Statistics-Mode|Statistics Mode]]
+- [[Complex-Mode|Complex Mode]]
+- [[Matrix,-Vector-Mode|Matrix / Vector Mode]]
+- [[Equation-Mode|Equation Mode]]
+- [[Table-Mode|Table Mode]]
+- [[Inequality-Mode|Inequality Mode]]
+- [[Distribution-Mode|Distribution Mode]]
+- [[Spreadsheet-Mode|Spreadsheet Mode]]
+- [[Algorithm-Mode|Algorithm Mode]]
+- [[MathBox-Mode|MathBox Mode]]
+- [[Errors,-Manual-Menu|Errors / Manual Menu]]
