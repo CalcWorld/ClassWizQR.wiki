@@ -12,4 +12,5 @@
 - [[Spreadsheet Mode|Spreadsheet-Mode]]
 - [[Algorithm Mode|Algorithm-Mode]]
 - [[MathBox Mode|MathBox-Mode]]
+- [[Sequence Mode|Sequence-Mode]]
 - [[Errors / Manual Menu|Errors,-Manual-Menu]]
